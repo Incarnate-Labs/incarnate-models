@@ -1,0 +1,13 @@
+The model files published in this repository's releases are licensed under the
+Creative Commons Attribution 4.0 International licence (CC BY 4.0):
+https://creativecommons.org/licenses/by/4.0/legalcode
+
+parakeet-encoder-v1:
+- Original model: "parakeet-tdt-0.6b-v3" by NVIDIA
+  https://huggingface.co/nvidia/parakeet-tdt-0.6b-v3
+- ONNX export: "parakeet-tdt-0.6b-v3-onnx" by istupakov
+  https://huggingface.co/istupakov/parakeet-tdt-0.6b-v3-onnx
+- Changes: the fp32 encoder was re-quantised to int8 by Incarnate Labs, keeping its
+  depthwise and input-subsampling convolutions in fp32.
+
+The models are provided as-is, without warranties of any kind.
